@@ -2,10 +2,12 @@ package com.baiktra.service;
 
 import com.baiktra.model.Student;
 import com.baiktra.repository.StudentRepository;
+import org.springframework.stereotype.Service;
 
 import java.util.List;
 import java.util.Map;
 
+@Service
 public class StudentServiceImpl implements StudentService{
 
     private final StudentRepository studentRepository;

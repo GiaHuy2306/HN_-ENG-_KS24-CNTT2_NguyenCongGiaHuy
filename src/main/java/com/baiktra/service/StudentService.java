@@ -6,7 +6,6 @@ import org.springframework.stereotype.Service;
 import java.util.List;
 import java.util.Map;
 
-@Service
 public interface StudentService {
     List<Student> findAll();
     Student findById(Long id);
